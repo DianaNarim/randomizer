@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Document</title>
+	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+</head>
+<body>
+	<div class="col-5 mx-auto text-center">
+		<h1>Случайное число от 0 до 100</h1>
+		<h2 class="random_number " style="font-size: 100px;">0</h2>
+		<button class="btn btn-success">Сгенерировать</button>
+	</div>
+	<script>
+		let number = document.querySelector(".random_number")
+		let btn = document.querySelector(".btn")
+		
+
+		function random_number() {
+			let num = Math.round(Math.random()*100)
+			return num
+		}	
+
+		btn.onclick = function(){
+			let n = random_number()
+			document.querySelector(".random_number").innerHTML = n;		
+		}
+	</script>
+</body>
+</html>
